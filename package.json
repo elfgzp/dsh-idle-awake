@@ -1,0 +1,45 @@
+{
+  "name": "dsh-idle-awake",
+  "version": "0.1.0",
+  "description": "An opt-in DSH plugin for keeping idle Macs awake with temporary macOS power assertions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "elfgzp",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "controller.js",
+    "macos.js",
+    "macos-probe.js",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "macos",
+    "caffeinate"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.21.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elfgzp/dsh-idle-awake.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

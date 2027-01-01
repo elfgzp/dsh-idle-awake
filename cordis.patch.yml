@@ -1,0 +1,3 @@
+- insert:
+    - id: idle-awake
+      name: dsh-idle-awake
