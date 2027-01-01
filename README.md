@@ -4,7 +4,18 @@
 
 ## 安装
 
-在 DSH 的插件管理中安装 Bundle，安装源填 `github:elfgzp/dsh-idle-awake`。安装到运行于目标 Mac 的 DSH 实例，随后在插件设置中开启。安装后默认关闭。
+在目标 Mac 的 DSH 插件管理中安装 Bundle，安装源填 `github:elfgzp/dsh-idle-awake`。安装后默认关闭。在「插件 → dsh-idle-awake → 设置」中开启空闲保活。
+
+不使用界面时，可以在已安装此 Bundle 的 DSH profile 补丁中覆盖这条配置。
+
+```yaml
+- id: idle-awake
+  config:
+    enabled: true
+    mode: system
+    idleSeconds: 45
+    durationMinutes: 120
+```
 
 ## 设置
 
